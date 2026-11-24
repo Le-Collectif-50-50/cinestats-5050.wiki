@@ -6,6 +6,10 @@
 
 Ce wiki relie les chantiers, leur historique et la documentation technique maintenue dans les dépôts.
 
+- [Nouveau module ingestion](Nouveau-module-ingestion).
+- [Migration et stabilisation de l’infrastructure](Migration-infrastructure).
+- [Contribuer au suivi](Contribuer-au-suivi).
+
 | Chantier | Suivi | Documentation |
 | --- | --- | --- |
 | Nouveau module ingestion | [Project ingestion](https://github.com/orgs/Le-Collectif-50-50/projects/1) | [Guide ingestion](https://github.com/Le-Collectif-50-50/cinestats-5050/blob/main/ingestion/README.md) |
