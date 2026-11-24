@@ -21,9 +21,10 @@ Une fusion ne prouve ni le déploiement ni la validation métier. Les vues Histo
 
 ## Automatisation
 
-La synchronisation des labels de statut liés aux PR existe déjà. La réconciliation des Projects demande un workflow dédié et l’installation de sa GitHub App. L’intervalle configuré est de quinze minutes, avec retards possibles côté GitHub. Consulter **Actions → Project sync** pour vérifier son activation et son dernier succès ; la présence des Projects ne prouve pas que cette planification est active.
+La synchronisation des labels de statut liés aux PR reste distincte de la réconciliation des Projects. Le workflow [Project sync](https://github.com/Le-Collectif-50-50/cinestats-5050/actions/workflows/project-sync.yml) utilise une GitHub App dédiée, installée sur les deux dépôts. Sa planification est activée toutes les quinze minutes, avec retards possibles côté GitHub. Le lancement manuel simule les changements par défaut ; désactiver **dry_run** pour appliquer la réconciliation. Consulter le dernier run pour vérifier le fonctionnement courant.
 
 - [Règles actuelles des statuts d’issues](https://github.com/Le-Collectif-50-50/cinestats-5050/blob/main/docs/runbooks/github-statuts-issues.md).
+- [Installation, statuts et reprise des Projects](https://github.com/Le-Collectif-50-50/cinestats-5050/blob/main/docs/runbooks/github-projects.md).
 - [Actions du dépôt](https://github.com/Le-Collectif-50-50/cinestats-5050/actions).
 - [Consignes de contribution](https://github.com/Le-Collectif-50-50/cinestats-5050/blob/main/AGENTS.md).
 
@@ -33,4 +34,4 @@ La synchronisation des labels de statut liés aux PR existe déjà. La réconcil
 
 | # | Date | Auteur | Observations |
 | --- | --- | --- | --- |
-| 1 | 2026-11-24 | Joel Teixeira | Règles de classement, lecture des statuts et vérification de l’automatisation. |
+| 1 | 2026-11-24 | Joel Teixeira | Règles de classement, lecture des statuts et activation vérifiée de l’automatisation. |
